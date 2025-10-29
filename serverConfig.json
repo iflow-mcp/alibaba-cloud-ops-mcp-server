@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"alibabacloud-ecs-mcp-server\":{\"command\":\"uvx\",\"args\":[\"--from\",\"iflow-mcp_alibaba-cloud-ops-mcp-server\",\"alibaba-cloud-ops-mcp-server\"],\"env\":{\"ALIBABA_CLOUD_ACCESS_KEY_ID\":\"${ALIBABA_CLOUD_ACCESS_KEY_ID}\",\"ALIBABA_CLOUD_ACCESS_KEY_SECRET\":\"${ALIBABA_CLOUD_ACCESS_KEY_SECRET}\"},\"values\":{\"ALIBABA_CLOUD_ACCESS_KEY_ID\":{\"type\":\"string\",\"title\":\"Alibaba Cloud Access Key ID\",\"description\":\"Your Alibaba Cloud Access Key ID\",\"default\":\"\"},\"ALIBABA_CLOUD_ACCESS_KEY_SECRET\":{\"type\":\"string\",\"title\":\"Alibaba Cloud Access Key Secret\",\"description\":\"Your Alibaba Cloud Access Key Secret\",\"default\":\"\"}}}}}"
+}

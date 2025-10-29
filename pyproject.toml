@@ -1,5 +1,5 @@
 [project]
-name = "alibaba-cloud-ops-mcp-server"
+name = "iflow-mcp_alibaba-cloud-ops-mcp-server"
 version = "0.9.8"
 description = "A MCP server for Alibaba Cloud"
 readme = "README.md"
